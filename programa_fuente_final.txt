@@ -4,34 +4,63 @@ programa proyectoFinal {
     texto saludo = "Proyecto final compiladores";
     constante entero c = 10;
 
+    // Leer valores desde teclado
+    entero x = leer("Ingresa un numero entero: ");
+    texto nombre = leer("Ingresa tu nombre: ");
+
+    imprimir("Hola, ");
+    imprimir(nombre);
+
+    // Expresiones aritmeticas con modulo
     a = a + c * 2;
+    entero resto = a % 3;
     imprimir(a);
+    imprimir(resto);
     imprimir(saludo);
 
+    // si-sino
     si (a > 10) {
         imprimir("Mayor que 10");
     } sino {
         imprimir("Menor o igual a 10");
     }
 
+    // si anidado con variable leida
+    si (x > 0) {
+        imprimir("Numero positivo");
+    } sino {
+        si (x == 0) {
+            imprimir("El numero es cero");
+        } sino {
+            imprimir("Numero negativo");
+        }
+    }
+
+    // mientras
     mientras (a > 0) {
         a = a - 3;
     }
 
+    // hacer-mientras
     hacer {
         a = a + 1;
     } mientras (a < 3);
 
+    // para
     para (entero i = 0; i < 3; i = i + 1) {
         imprimir(i);
     }
 
+    // segun-caso
     segun (a) {
         caso 0:
             imprimir("cero");
             romper;
         caso 1:
             imprimir("uno");
+            romper;
+        caso 2:
+            imprimir("dos");
             romper;
         defecto:
             imprimir("otro valor");

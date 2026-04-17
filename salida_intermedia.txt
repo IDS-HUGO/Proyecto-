@@ -6,52 +6,82 @@ DECL saludo : TEXTO VAR
 saludo = "Proyecto final compiladores"
 DECL c : ENTERO CONST
 c = 10
-T1 = c * 2
-T2 = a + T1
-a = T2
+DECL x : ENTERO VAR
+T1 = leer("Ingresa un numero entero: ")
+x = T1
+DECL nombre : TEXTO VAR
+T2 = leer("Ingresa tu nombre: ")
+nombre = T2
+PRINT "Hola, "
+PRINT nombre
+T3 = c * 2
+T4 = a + T3
+a = T4
+DECL resto : ENTERO VAR
+T5 = a % 3
+resto = T5
 PRINT a
+PRINT resto
 PRINT saludo
-T3 = a > 10
-IF_FALSE T3 GOTO L1
+T6 = a > 10
+IF_FALSE T6 GOTO L1
 PRINT "Mayor que 10"
 GOTO L2
 L1:
 PRINT "Menor o igual a 10"
 L2:
+T7 = x > 0
+IF_FALSE T7 GOTO L3
+PRINT "Numero positivo"
+GOTO L4
 L3:
-T4 = a > 0
-IF_FALSE T4 GOTO L4
-T5 = a - 3
-a = T5
-GOTO L3
-L4:
+T8 = x == 0
+IF_FALSE T8 GOTO L5
+PRINT "El numero es cero"
+GOTO L6
 L5:
-T6 = a + 1
-a = T6
-T7 = a < 3
-IF T7 GOTO L5
+PRINT "Numero negativo"
 L6:
-DECL i : ENTERO VAR
-i = 0
+L4:
 L7:
-T8 = i < 3
-IF_FALSE T8 GOTO L8
-PRINT i
-T9 = i + 1
-i = T9
+T9 = a > 0
+IF_FALSE T9 GOTO L8
+T10 = a - 3
+a = T10
 GOTO L7
 L8:
-T10 = a == 0
-IF T10 GOTO L11
-T11 = a == 1
-IF T11 GOTO L12
-GOTO L10
-L11:
-PRINT "cero"
-GOTO L9
-L12:
-PRINT "uno"
-GOTO L9
-L10:
-PRINT "otro valor"
 L9:
+T11 = a + 1
+a = T11
+T12 = a < 3
+IF T12 GOTO L9
+L10:
+DECL i : ENTERO VAR
+i = 0
+L11:
+T13 = i < 3
+IF_FALSE T13 GOTO L12
+PRINT i
+T14 = i + 1
+i = T14
+GOTO L11
+L12:
+T15 = a == 0
+IF T15 GOTO L15
+T16 = a == 1
+IF T16 GOTO L16
+T17 = a == 2
+IF T17 GOTO L17
+GOTO L14
+L15:
+PRINT "cero"
+GOTO L13
+L16:
+PRINT "uno"
+GOTO L13
+L17:
+PRINT "dos"
+GOTO L13
+L14:
+PRINT "otro valor"
+L13:

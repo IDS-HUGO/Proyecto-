@@ -22,11 +22,13 @@ enum TokenType {
     DEFECTO,
     ROMPER,
     IMPRIMIR,
+    LEER,        // NUEVO: lectura desde teclado
 
     MAS,
     MENOS,
     POR,
     DIV,
+    MODULO,      // NUEVO: operador %
     ASIGNAR,
     IGUAL,
     DIFERENTE,
@@ -46,5 +48,3 @@ enum TokenType {
     LLAVE_ABRE,
     LLAVE_CIERRA
 }
-
-

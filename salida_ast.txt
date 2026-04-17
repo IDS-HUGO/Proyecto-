@@ -8,14 +8,26 @@ Bloque
     init: Literal(Proyecto final compiladores)
   Declaracion ENTERO c (const)
     init: Literal(10)
+  Declaracion ENTERO x
+  Declaracion TEXTO nombre
+  Imprimir
+    expr: Literal(Hola, )
+  Imprimir
+    expr: Variable(nombre)
   Asignacion a
     valor: Binaria(+)
       izq: Variable(a)
       der: Binaria(*)
         izq: Variable(c)
         der: Literal(2)
+  Declaracion ENTERO resto
+    init: Binaria(%)
+      izq: Variable(a)
+      der: Literal(3)
   Imprimir
     expr: Variable(a)
+  Imprimir
+    expr: Variable(resto)
   Imprimir
     expr: Variable(saludo)
   Si
@@ -30,6 +42,28 @@ Bloque
       Bloque
         Imprimir
           expr: Literal(Menor o igual a 10)
+  Si
+    condicion: Binaria(>)
+      izq: Variable(x)
+      der: Literal(0)
+    Entonces
+      Bloque
+        Imprimir
+          expr: Literal(Numero positivo)
+    Sino
+      Bloque
+        Si
+          condicion: Binaria(==)
+            izq: Variable(x)
+            der: Literal(0)
+          Entonces
+            Bloque
+              Imprimir
+                expr: Literal(El numero es cero)
+          Sino
+            Bloque
+              Imprimir
+                expr: Literal(Numero negativo)
   Mientras
     condicion: Binaria(>)
       izq: Variable(a)
@@ -73,6 +107,10 @@ Bloque
       Imprimir
         expr: Literal(uno)
       Romper
+    Caso 2
+      Imprimir
+        expr: Literal(dos)
+      Romper
     Defecto
       Bloque
         Imprimir
@@ -88,33 +126,49 @@ Bloque
                 ├── Proyect...
                 └── D(E)
                     ├── 10
-                    └── =
-                        ├── id
-                        └── Prt
-                            ├── id
+                    └── D(E)
+                        └── D(T)
                             └── Prt
-                                ├── id
-                                └── If
-                                    ├── >
-                                    │   ├── id
-                                    │   └── 10
-                                    └── W
-                                        ├── >
-                                        │   ├── id
-                                        │   └── 0
-                                        └── Do
-                                            ├── Blq
-                                            │   └── =
-                                            │       ├── id
-                                            │       └── +
-                                            │           ├── id
-                                            │           └── 1
-                                            └── For
-                                                ├── D(E)
-                                                │   ├── 0
-                                                │   └── Cond
-                                                │       └── <
-                                                │           ├── id
-                                                │           └── 3
-                                                └── Swt
-                                                    └── id
+                                ├── Hola, 
+                                └── Prt
+                                    ├── id
+                                    └── =
+                                        ├── id
+                                        └── D(E)
+                                            ├── %
+                                            │   ├── id
+                                            │   └── 3
+                                            └── Prt
+                                                ├── id
+                                                └── Prt
+                                                    ├── id
+                                                    └── Prt
+                                                        ├── id
+                                                        └── If
+                                                            ├── >
+                                                            │   ├── id
+                                                            │   └── 10
+                                                            └── If
+                                                                ├── >
+                                                                │   ├── id
+                                                                │   └── 0
+                                                                └── W
+                                                                    ├── >
+                                                                    │   ├── id
+                                                                    │   └── 0
+                                                                    └── Do
+                                                                        ├── Blq
+                                                                        │   └── =
+                                                                        │       ├── id
+                                                                        │       └── +
+                                                                        │           ├── id
+                                                                        │           └── 1
+                                                                        └── For
+                                                                            ├── D(E)
+                                                                            │   ├── 0
+                                                                            │   └── Cond
+                                                                            │       └── <
+                                                                            │           ├── id
+                                                                            │           └── 3
+                                                                            └── Swt
+                                                                                └── id
