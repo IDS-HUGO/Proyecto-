@@ -1,0 +1,39 @@
+programa proyectoFinal {
+    entero a = 5;
+    decimal b = 2.5;
+    texto saludo = "Proyecto final compiladores";
+    constante entero c = 10;
+
+    a = a + c * 2;
+    imprimir(a);
+    imprimir(saludo);
+
+    si (a > 10) {
+        imprimir("Mayor que 10");
+    } sino {
+        imprimir("Menor o igual a 10");
+    }
+
+    mientras (a > 0) {
+        a = a - 3;
+    }
+
+    hacer {
+        a = a + 1;
+    } mientras (a < 3);
+
+    para (entero i = 0; i < 3; i = i + 1) {
+        imprimir(i);
+    }
+
+    segun (a) {
+        caso 0:
+            imprimir("cero");
+            romper;
+        caso 1:
+            imprimir("uno");
+            romper;
+        defecto:
+            imprimir("otro valor");
+    }
+}

@@ -1,0 +1,120 @@
+Programa(proyectoFinal)
+Bloque
+  Declaracion ENTERO a
+    init: Literal(5)
+  Declaracion DECIMAL b
+    init: Literal(2.5)
+  Declaracion TEXTO saludo
+    init: Literal(Proyecto final compiladores)
+  Declaracion ENTERO c (const)
+    init: Literal(10)
+  Asignacion a
+    valor: Binaria(+)
+      izq: Variable(a)
+      der: Binaria(*)
+        izq: Variable(c)
+        der: Literal(2)
+  Imprimir
+    expr: Variable(a)
+  Imprimir
+    expr: Variable(saludo)
+  Si
+    condicion: Binaria(>)
+      izq: Variable(a)
+      der: Literal(10)
+    Entonces
+      Bloque
+        Imprimir
+          expr: Literal(Mayor que 10)
+    Sino
+      Bloque
+        Imprimir
+          expr: Literal(Menor o igual a 10)
+  Mientras
+    condicion: Binaria(>)
+      izq: Variable(a)
+      der: Literal(0)
+    Bloque
+      Asignacion a
+        valor: Binaria(-)
+          izq: Variable(a)
+          der: Literal(3)
+  HacerMientras
+    Bloque
+      Asignacion a
+        valor: Binaria(+)
+          izq: Variable(a)
+          der: Literal(1)
+    condicion: Binaria(<)
+      izq: Variable(a)
+      der: Literal(3)
+  Para
+    init
+      Declaracion ENTERO i
+        init: Literal(0)
+    condicion: Binaria(<)
+      izq: Variable(i)
+      der: Literal(3)
+    update
+      Asignacion i
+        valor: Binaria(+)
+          izq: Variable(i)
+          der: Literal(1)
+    Bloque
+      Imprimir
+        expr: Variable(i)
+  Segun
+    control: Variable(a)
+    Caso 0
+      Imprimir
+        expr: Literal(cero)
+      Romper
+    Caso 1
+      Imprimir
+        expr: Literal(uno)
+      Romper
+    Defecto
+      Bloque
+        Imprimir
+          expr: Literal(otro valor)
+
+
+└── Prog
+    └── D(E)
+        ├── 5
+        └── D(D)
+            ├── 2.5
+            └── D(T)
+                ├── Proyect...
+                └── D(E)
+                    ├── 10
+                    └── =
+                        ├── id
+                        └── Prt
+                            ├── id
+                            └── Prt
+                                ├── id
+                                └── If
+                                    ├── >
+                                    │   ├── id
+                                    │   └── 10
+                                    └── W
+                                        ├── >
+                                        │   ├── id
+                                        │   └── 0
+                                        └── Do
+                                            ├── Blq
+                                            │   └── =
+                                            │       ├── id
+                                            │       └── +
+                                            │           ├── id
+                                            │           └── 1
+                                            └── For
+                                                ├── D(E)
+                                                │   ├── 0
+                                                │   └── Cond
+                                                │       └── <
+                                                │           ├── id
+                                                │           └── 3
+                                                └── Swt
+                                                    └── id

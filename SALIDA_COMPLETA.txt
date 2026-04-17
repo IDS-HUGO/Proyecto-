@@ -1,0 +1,592 @@
+
+===============================================================================
+         COMPILADOR - PROYECTO FINAL COMPILADORES
+              Universidad Politecnica de Chiapas
+            Asignatura: Compiladores e Interpretes
+===============================================================================
+
+===============================================================================
+=== ANALISIS LEXICO ===
+===============================================================================
+
+PROGRAMA('programa')@1:1
+IDENTIFICADOR('proyectoFinal')@1:10
+LLAVE_ABRE('{')@1:24
+ENTERO_TIPO('entero')@2:5
+IDENTIFICADOR('a')@2:12
+ASIGNAR('=')@2:14
+ENTERO('5')@2:16
+PUNTO_Y_COMA(';')@2:17
+DECIMAL_TIPO('decimal')@3:5
+IDENTIFICADOR('b')@3:13
+ASIGNAR('=')@3:15
+DECIMAL('2.5')@3:17
+PUNTO_Y_COMA(';')@3:20
+TEXTO_TIPO('texto')@4:5
+IDENTIFICADOR('saludo')@4:11
+ASIGNAR('=')@4:18
+TEXTO('Proyecto final compiladores')@4:20
+PUNTO_Y_COMA(';')@4:49
+CONSTANTE('constante')@5:5
+ENTERO_TIPO('entero')@5:15
+IDENTIFICADOR('c')@5:22
+ASIGNAR('=')@5:24
+ENTERO('10')@5:26
+PUNTO_Y_COMA(';')@5:28
+IDENTIFICADOR('a')@7:5
+ASIGNAR('=')@7:7
+IDENTIFICADOR('a')@7:9
+MAS('+')@7:11
+IDENTIFICADOR('c')@7:13
+POR('*')@7:15
+ENTERO('2')@7:17
+PUNTO_Y_COMA(';')@7:18
+IMPRIMIR('imprimir')@8:5
+PARENTESIS_ABRE('(')@8:13
+IDENTIFICADOR('a')@8:14
+PARENTESIS_CIERRA(')')@8:15
+PUNTO_Y_COMA(';')@8:16
+IMPRIMIR('imprimir')@9:5
+PARENTESIS_ABRE('(')@9:13
+IDENTIFICADOR('saludo')@9:14
+PARENTESIS_CIERRA(')')@9:20
+PUNTO_Y_COMA(';')@9:21
+SI('si')@11:5
+PARENTESIS_ABRE('(')@11:8
+IDENTIFICADOR('a')@11:9
+MAYOR('>')@11:11
+ENTERO('10')@11:13
+PARENTESIS_CIERRA(')')@11:15
+LLAVE_ABRE('{')@11:17
+IMPRIMIR('imprimir')@12:9
+PARENTESIS_ABRE('(')@12:17
+TEXTO('Mayor que 10')@12:18
+PARENTESIS_CIERRA(')')@12:32
+PUNTO_Y_COMA(';')@12:33
+LLAVE_CIERRA('}')@13:5
+SINO('sino')@13:7
+LLAVE_ABRE('{')@13:12
+IMPRIMIR('imprimir')@14:9
+PARENTESIS_ABRE('(')@14:17
+TEXTO('Menor o igual a 10')@14:18
+PARENTESIS_CIERRA(')')@14:38
+PUNTO_Y_COMA(';')@14:39
+LLAVE_CIERRA('}')@15:5
+MIENTRAS('mientras')@17:5
+PARENTESIS_ABRE('(')@17:14
+IDENTIFICADOR('a')@17:15
+MAYOR('>')@17:17
+ENTERO('0')@17:19
+PARENTESIS_CIERRA(')')@17:20
+LLAVE_ABRE('{')@17:22
+IDENTIFICADOR('a')@18:9
+ASIGNAR('=')@18:11
+IDENTIFICADOR('a')@18:13
+MENOS('-')@18:15
+ENTERO('3')@18:17
+PUNTO_Y_COMA(';')@18:18
+LLAVE_CIERRA('}')@19:5
+HACER('hacer')@21:5
+LLAVE_ABRE('{')@21:11
+IDENTIFICADOR('a')@22:9
+ASIGNAR('=')@22:11
+IDENTIFICADOR('a')@22:13
+MAS('+')@22:15
+ENTERO('1')@22:17
+PUNTO_Y_COMA(';')@22:18
+LLAVE_CIERRA('}')@23:5
+MIENTRAS('mientras')@23:7
+PARENTESIS_ABRE('(')@23:16
+IDENTIFICADOR('a')@23:17
+MENOR('<')@23:19
+ENTERO('3')@23:21
+PARENTESIS_CIERRA(')')@23:22
+PUNTO_Y_COMA(';')@23:23
+PARA('para')@25:5
+PARENTESIS_ABRE('(')@25:10
+ENTERO_TIPO('entero')@25:11
+IDENTIFICADOR('i')@25:18
+ASIGNAR('=')@25:20
+ENTERO('0')@25:22
+PUNTO_Y_COMA(';')@25:23
+IDENTIFICADOR('i')@25:25
+MENOR('<')@25:27
+ENTERO('3')@25:29
+PUNTO_Y_COMA(';')@25:30
+IDENTIFICADOR('i')@25:32
+ASIGNAR('=')@25:34
+IDENTIFICADOR('i')@25:36
+MAS('+')@25:38
+ENTERO('1')@25:40
+PARENTESIS_CIERRA(')')@25:41
+LLAVE_ABRE('{')@25:43
+IMPRIMIR('imprimir')@26:9
+PARENTESIS_ABRE('(')@26:17
+IDENTIFICADOR('i')@26:18
+PARENTESIS_CIERRA(')')@26:19
+PUNTO_Y_COMA(';')@26:20
+LLAVE_CIERRA('}')@27:5
+SEGUN('segun')@29:5
+PARENTESIS_ABRE('(')@29:11
+IDENTIFICADOR('a')@29:12
+PARENTESIS_CIERRA(')')@29:13
+LLAVE_ABRE('{')@29:15
+CASO('caso')@30:9
+ENTERO('0')@30:14
+DOS_PUNTOS(':')@30:15
+IMPRIMIR('imprimir')@31:13
+PARENTESIS_ABRE('(')@31:21
+TEXTO('cero')@31:22
+PARENTESIS_CIERRA(')')@31:28
+PUNTO_Y_COMA(';')@31:29
+ROMPER('romper')@32:13
+PUNTO_Y_COMA(';')@32:19
+CASO('caso')@33:9
+ENTERO('1')@33:14
+DOS_PUNTOS(':')@33:15
+IMPRIMIR('imprimir')@34:13
+PARENTESIS_ABRE('(')@34:21
+TEXTO('uno')@34:22
+PARENTESIS_CIERRA(')')@34:27
+PUNTO_Y_COMA(';')@34:28
+ROMPER('romper')@35:13
+PUNTO_Y_COMA(';')@35:19
+DEFECTO('defecto')@36:9
+DOS_PUNTOS(':')@36:16
+IMPRIMIR('imprimir')@37:13
+PARENTESIS_ABRE('(')@37:21
+TEXTO('otro valor')@37:22
+PARENTESIS_CIERRA(')')@37:34
+PUNTO_Y_COMA(';')@37:35
+LLAVE_CIERRA('}')@38:5
+LLAVE_CIERRA('}')@39:1
+EOF('')@40:1
+
+===============================================================================
+=== ANALISIS SINTACTICO ===
+===============================================================================
+
+Programa: proyectoFinal
+AST generado correctamente
+
+Arbol Sintactico:
+================
+
+Programa(proyectoFinal)
+Bloque
+  Declaracion ENTERO a
+    init: Literal(5)
+  Declaracion DECIMAL b
+    init: Literal(2.5)
+  Declaracion TEXTO saludo
+    init: Literal(Proyecto final compiladores)
+  Declaracion ENTERO c (const)
+    init: Literal(10)
+  Asignacion a
+    valor: Binaria(+)
+      izq: Variable(a)
+      der: Binaria(*)
+        izq: Variable(c)
+        der: Literal(2)
+  Imprimir
+    expr: Variable(a)
+  Imprimir
+    expr: Variable(saludo)
+  Si
+    condicion: Binaria(>)
+      izq: Variable(a)
+      der: Literal(10)
+    Entonces
+      Bloque
+        Imprimir
+          expr: Literal(Mayor que 10)
+    Sino
+      Bloque
+        Imprimir
+          expr: Literal(Menor o igual a 10)
+  Mientras
+    condicion: Binaria(>)
+      izq: Variable(a)
+      der: Literal(0)
+    Bloque
+      Asignacion a
+        valor: Binaria(-)
+          izq: Variable(a)
+          der: Literal(3)
+  HacerMientras
+    Bloque
+      Asignacion a
+        valor: Binaria(+)
+          izq: Variable(a)
+          der: Literal(1)
+    condicion: Binaria(<)
+      izq: Variable(a)
+      der: Literal(3)
+  Para
+    init
+      Declaracion ENTERO i
+        init: Literal(0)
+    condicion: Binaria(<)
+      izq: Variable(i)
+      der: Literal(3)
+    update
+      Asignacion i
+        valor: Binaria(+)
+          izq: Variable(i)
+          der: Literal(1)
+    Bloque
+      Imprimir
+        expr: Variable(i)
+  Segun
+    control: Variable(a)
+    Caso 0
+      Imprimir
+        expr: Literal(cero)
+      Romper
+    Caso 1
+      Imprimir
+        expr: Literal(uno)
+      Romper
+    Defecto
+      Bloque
+        Imprimir
+          expr: Literal(otro valor)
+
+
+??? Prog
+    ??? D(E)
+        ??? 5
+        ??? D(D)
+            ??? 2.5
+            ??? D(T)
+                ??? Proyect...
+                ??? D(E)
+                    ??? 10
+                    ??? =
+                        ??? id
+                        ??? Prt
+                            ??? id
+                            ??? Prt
+                                ??? id
+                                ??? If
+                                    ??? >
+                                    ?   ??? id
+                                    ?   ??? 10
+                                    ??? W
+                                        ??? >
+                                        ?   ??? id
+                                        ?   ??? 0
+                                        ??? Do
+                                            ??? Blq
+                                            ?   ??? =
+                                            ?       ??? id
+                                            ?       ??? +
+                                            ?           ??? id
+                                            ?           ??? 1
+                                            ??? For
+                                                ??? D(E)
+                                                ?   ??? 0
+                                                ?   ??? Cond
+                                                ?       ??? <
+                                                ?           ??? id
+                                                ?           ??? 3
+                                                ??? Swt
+                                                    ??? id
+
+
+===============================================================================
+=== ANALISIS SEMANTICO ===
+===============================================================================
+
+Resultado: Semantica correcta
+
+
+===============================================================================
+TABLA DE SIMBOLOS
+===============================================================================
+
+Lexema                    | Tipo Token      | Tipo Dato            | Linea      | Reservada   
+------------------------------------------------------------------------------------------
+programa                  | KEYWORD         | Palabra Reservada    | 0          | Si          
+entero                    | KEYWORD         | Palabra Reservada    | 0          | Si          
+decimal                   | KEYWORD         | Palabra Reservada    | 0          | Si          
+texto                     | KEYWORD         | Palabra Reservada    | 0          | Si          
+constante                 | KEYWORD         | Palabra Reservada    | 0          | Si          
+si                        | KEYWORD         | Palabra Reservada    | 0          | Si          
+sino                      | KEYWORD         | Palabra Reservada    | 0          | Si          
+mientras                  | KEYWORD         | Palabra Reservada    | 0          | Si          
+hacer                     | KEYWORD         | Palabra Reservada    | 0          | Si          
+para                      | KEYWORD         | Palabra Reservada    | 0          | Si          
+segun                     | KEYWORD         | Palabra Reservada    | 0          | Si          
+caso                      | KEYWORD         | Palabra Reservada    | 0          | Si          
+defecto                   | KEYWORD         | Palabra Reservada    | 0          | Si          
+romper                    | KEYWORD         | Palabra Reservada    | 0          | Si          
+imprimir                  | KEYWORD         | Palabra Reservada    | 0          | Si          
+------------------------------------------------------------------------------------------
+a                         | ID              | ENTERO               | 0          | No          
+b                         | ID              | DECIMAL              | 0          | No          
+c                         | ID              | ENTERO               | 0          | Si          
+saludo                    | ID              | TEXTO                | 0          | No          
+i                         | ID              | ENTERO               | 0          | No          
+
+===============================================================================
+ESTADISTICAS: 15 palabras reservadas, 5 identificadores
+===============================================================================
+
+
+===============================================================================
+=== CODIGO INTERMEDIO ===
+===============================================================================
+
+DECL a : ENTERO VAR
+a = 5
+DECL b : DECIMAL VAR
+b = 2.5
+DECL saludo : TEXTO VAR
+saludo = "Proyecto final compiladores"
+DECL c : ENTERO CONST
+c = 10
+T1 = c * 2
+T2 = a + T1
+a = T2
+PRINT a
+PRINT saludo
+T3 = a > 10
+IF_FALSE T3 GOTO L1
+PRINT "Mayor que 10"
+GOTO L2
+L1:
+PRINT "Menor o igual a 10"
+L2:
+L3:
+T4 = a > 0
+IF_FALSE T4 GOTO L4
+T5 = a - 3
+a = T5
+GOTO L3
+L4:
+L5:
+T6 = a + 1
+a = T6
+T7 = a < 3
+IF T7 GOTO L5
+L6:
+DECL i : ENTERO VAR
+i = 0
+L7:
+T8 = i < 3
+IF_FALSE T8 GOTO L8
+PRINT i
+T9 = i + 1
+i = T9
+GOTO L7
+L8:
+T10 = a == 0
+IF T10 GOTO L11
+T11 = a == 1
+IF T11 GOTO L12
+GOTO L10
+L11:
+PRINT "cero"
+GOTO L9
+L12:
+PRINT "uno"
+GOTO L9
+L10:
+PRINT "otro valor"
+L9:
+
+===============================================================================
+=== OPTIMIZACION ===
+===============================================================================
+
+DECL a : ENTERO VAR
+a = 5
+DECL b : DECIMAL VAR
+b = 2.5
+DECL saludo : TEXTO VAR
+saludo = "Proyecto final compiladores"
+DECL c : ENTERO CONST
+c = 10
+T1 = 20
+T2 = 5 + T1
+a = T2
+PRINT a
+PRINT saludo
+T3 = T2 > 10
+IF_FALSE T3 GOTO L1
+PRINT "Mayor que 10"
+GOTO L2
+L1:
+PRINT "Menor o igual a 10"
+L2:
+L3:
+T4 = a > 0
+IF_FALSE T4 GOTO L4
+T5 = a - 3
+a = T5
+GOTO L3
+L4:
+L5:
+T6 = a + 1
+a = T6
+T7 = T6 < 3
+IF T7 GOTO L5
+L6:
+DECL i : ENTERO VAR
+i = 0
+L7:
+T8 = i < 3
+IF_FALSE T8 GOTO L8
+PRINT i
+T9 = i + 1
+i = T9
+GOTO L7
+L8:
+T10 = a == 0
+IF T10 GOTO L11
+T11 = a == 1
+IF T11 GOTO L12
+GOTO L10
+L11:
+PRINT "cero"
+GOTO L9
+L12:
+PRINT "uno"
+GOTO L9
+L10:
+PRINT "otro valor"
+L9:
+
+===============================================================================
+=== CODIGO OBJETO ===
+===============================================================================
+
+LABEL decl:a:ENTERO:VAR
+PUSH 5
+STORE a
+LABEL decl:b:DECIMAL:VAR
+PUSH 2.5
+STORE b
+LABEL decl:saludo:TEXTO:VAR
+PUSH "Proyecto final compiladores"
+STORE saludo
+LABEL decl:c:ENTERO:CONST
+PUSH 10
+STORE c
+PUSH 20
+STORE T1
+PUSH 5
+LOAD T1
+ADD
+STORE T2
+LOAD T2
+STORE a
+PRINT a
+PRINT saludo
+LOAD T2
+PUSH 10
+CMP_GT
+STORE T3
+LOAD T3
+JZ L1
+PRINT "Mayor que 10"
+JMP L2
+LABEL L1
+PRINT "Menor o igual a 10"
+LABEL L2
+LABEL L3
+LOAD a
+PUSH 0
+CMP_GT
+STORE T4
+LOAD T4
+JZ L4
+LOAD a
+PUSH 3
+SUB
+STORE T5
+LOAD T5
+STORE a
+JMP L3
+LABEL L4
+LABEL L5
+LOAD a
+PUSH 1
+ADD
+STORE T6
+LOAD T6
+STORE a
+LOAD T6
+PUSH 3
+CMP_LT
+STORE T7
+LOAD T7
+JNZ L5
+LABEL L6
+LABEL decl:i:ENTERO:VAR
+PUSH 0
+STORE i
+LABEL L7
+LOAD i
+PUSH 3
+CMP_LT
+STORE T8
+LOAD T8
+JZ L8
+PRINT i
+LOAD i
+PUSH 1
+ADD
+STORE T9
+LOAD T9
+STORE i
+JMP L7
+LABEL L8
+LOAD a
+PUSH 0
+CMP_EQ
+STORE T10
+LOAD T10
+JNZ L11
+LOAD a
+PUSH 1
+CMP_EQ
+STORE T11
+LOAD T11
+JNZ L12
+JMP L10
+LABEL L11
+PRINT "cero"
+JMP L9
+LABEL L12
+PRINT "uno"
+JMP L9
+LABEL L10
+PRINT "otro valor"
+LABEL L9
+HALT
+
+===============================================================================
+=== EJECUCION ===
+===============================================================================
+
+25
+Proyecto final compiladores
+Mayor que 10
+0
+1
+2
+otro valor
+
+===============================================================================
+RESUMEN DE COMPILACION
+===============================================================================
+Tokens reconocidos:         152
+Instrucciones intermedias:  57
+Instrucciones optimizadas:  57
+Instrucciones objeto:       104
+
+ESTADO: COMPILACION EXITOSA - TODAS LAS FASES COMPLETADAS
+===============================================================================
+
